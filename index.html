@@ -92,7 +92,7 @@
   }
   .ev.has-img textarea { display: none; }
   /* الباركود يظهر كاملاً داخل الشاهد بدون قص */
-  .ev.qr img { object-fit: contain; background: #fff; padding: 1.5cqw; }
+  .ev.qr img { object-fit: contain; padding: 2cqw; }
 
   .hint { max-width: 794px; margin: 12px auto 0; font-size: 13px; color: #6b766f; text-align: center; }
 
@@ -2726,7 +2726,6 @@ var qrcode = function() {
             ctx.save();
             roundRect(ctx, b.x, b.y, b.w, b.h, parseFloat(getComputedStyle(ev).borderTopLeftRadius) * k);
             ctx.clip();
-            if (contain) { ctx.fillStyle = "#fff"; ctx.fillRect(b.x, b.y, b.w, b.h); }
             ctx.imageSmoothingEnabled = !contain;
             ctx.drawImage(im, b.x + (b.w - iw) / 2, b.y + (b.h - ih) / 2, iw, ih);
             ctx.restore();
